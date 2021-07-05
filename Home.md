@@ -1,8 +1,20 @@
 # 構造
 ~~~
 Top
-
-  bombGame
+  ┣ 確認問題
+  ┃  ┗入力式確認問題
+  ┣ ミニゲーム
+  ┃  ┣ 神経衰弱
+  ┃  ┣ ヌメロン
+  ┃  ┗ 爆弾解除
+  ┗ 検索機能
+~~~
+## 確認問題
+## 神経衰弱
+## ヌメロン
+## 爆弾解除
+~~~
+bombGame
   ┣ css
   ┃  ┣ bombstyle.css
   ┃  ┗ load.css
@@ -29,3 +41,4 @@ Top
   ┣ bomb.html
   ┗ minigame.html
 ~~~
+## 検索機能
